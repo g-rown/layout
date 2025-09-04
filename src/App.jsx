@@ -8,7 +8,7 @@ function App() {
   return (
   <div className="container">
 
-    <div className="header">Header</div>
+    <div className="header">Ronian Gulles</div>
 
     <div className="content">
 
@@ -31,7 +31,7 @@ function App() {
 
     </div>
 
-    <div className="footer">Footer</div>
+    <div className="footer">C-PCIT9 IT3A</div>
 
   </div>
   )
